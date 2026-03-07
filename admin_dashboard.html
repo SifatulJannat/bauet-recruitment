@@ -171,10 +171,12 @@ body{font-family:'Inter',sans-serif;}
     </div>
 
     <!-- Tabs -->
-    <div class="flex gap-2 mb-4">
+    <div class="flex flex-wrap gap-2 mb-4">
         <button class="tab-btn active text-xs" onclick="switchDetailTab('personal',this)">Personal Info</button>
         <button class="tab-btn text-xs" onclick="switchDetailTab('address',this)">Address</button>
         <button class="tab-btn text-xs" onclick="switchDetailTab('education',this)">Education</button>
+        <button class="tab-btn text-xs" onclick="switchDetailTab('experience',this)">Experience</button>
+        <button class="tab-btn text-xs" onclick="switchDetailTab('publication',this)">Publication</button>
         <button class="tab-btn text-xs" onclick="switchDetailTab('job',this)">Application</button>
     </div>
 
@@ -202,12 +204,22 @@ body{font-family:'Inter',sans-serif;}
 
     <!-- Education -->
     <div id="dtab-education" class="hidden">
-        <div id="dEduTable" class="overflow-x-auto">
+        <div class="overflow-x-auto">
             <table class="table table-xs w-full">
-                <thead class="bg-gray-50"><tr><th>Level</th><th>Examination</th><th>Board/University</th><th>Result</th><th>Year</th></tr></thead>
+                <thead class="bg-gray-50"><tr><th>Level</th><th>Examination</th><th>Subject</th><th>Board/University</th><th>Result</th><th>Year</th></tr></thead>
                 <tbody id="dEduBody"></tbody>
             </table>
         </div>
+    </div>
+
+    <!-- Experience -->
+    <div id="dtab-experience" class="hidden">
+        <div id="dExpContent"><p class="text-center text-gray-400 py-6">No experience data</p></div>
+    </div>
+
+    <!-- Publication -->
+    <div id="dtab-publication" class="hidden">
+        <div id="dPubContent"><p class="text-center text-gray-400 py-6">No publication data</p></div>
     </div>
 
     <!-- Job/Application -->
@@ -272,7 +284,7 @@ function switchJobTab(tab,btn){
 
 // ===== Detail modal tabs =====
 function switchDetailTab(tab,btn){
-    ['personal','address','education','job'].forEach(t=>{
+    ['personal','address','education','experience','publication','job'].forEach(t=>{
         document.getElementById('dtab-'+t).classList.toggle('hidden',t!==tab);
     });
     document.querySelectorAll('#detailModal .tab-btn').forEach(b=>b.classList.remove('active'));
@@ -403,13 +415,52 @@ async function openDetailModal(appId){
         });
         // Education
         const tb=document.getElementById('dEduBody');
-        tb.innerHTML=d.education.length?d.education.map(e=>`
+        tb.innerHTML=(d.education&&d.education.length)?d.education.map(e=>`
             <tr><td class="font-semibold">${e.level}</td>
             <td>${e.examination||'—'}</td>
+            <td>${e.subject_degree||'—'}</td>
             <td>${e.board||e.university||'—'}</td>
             <td>${e.result||'—'}</td>
             <td>${e.passing_year||'—'}</td></tr>`).join('')
-            :'<tr><td colspan="5" class="text-center text-gray-400 py-4">No education data</td></tr>';
+            :'<tr><td colspan="6" class="text-center text-gray-400 py-4">No education data</td></tr>';
+        // Experience
+        const expDiv=document.getElementById('dExpContent');
+        if(d.experience&&d.experience.length){
+            expDiv.innerHTML=d.experience.map((ex,i)=>`
+                <div class="border border-gray-200 rounded-xl p-4 mb-3 bg-gray-50">
+                    <div class="flex justify-between items-start mb-2">
+                        <div>
+                            <p class="font-bold text-sm">${ex.designation||'—'}</p>
+                            <p class="text-[#246b07] font-semibold text-sm">${ex.organization||'—'}</p>
+                            ${ex.department?`<p class="text-gray-400 text-xs">${ex.department}</p>`:''}
+                        </div>
+                        <span class="text-xs text-gray-400 whitespace-nowrap ml-2">
+                            ${ex.from_date||''}${ex.from_date?' → ':''}${ex.to_date||'Present'}
+                        </span>
+                    </div>
+                    ${ex.responsibilities?`<p class="text-xs text-gray-600 mt-1">${ex.responsibilities}</p>`:''}
+                </div>`).join('');
+        } else {
+            expDiv.innerHTML='<p class="text-center text-gray-400 py-6">No experience data</p>';
+        }
+        // Publication
+        const pubDiv=document.getElementById('dPubContent');
+        if(d.publication&&d.publication.length){
+            pubDiv.innerHTML=d.publication.map((pb,i)=>`
+                <div class="border border-gray-200 rounded-xl p-4 mb-3 bg-gray-50">
+                    <div class="flex justify-between items-start gap-2">
+                        <p class="font-semibold text-sm flex-1">${pb.title||'—'}</p>
+                        <span class="badge badge-outline badge-sm whitespace-nowrap">${pb.type||'—'}</span>
+                    </div>
+                    <p class="text-[#246b07] text-xs mt-1">${pb.publisher||'—'}</p>
+                    <div class="flex gap-4 mt-1">
+                        ${pb.year?`<span class="text-xs text-gray-400">Year: ${pb.year}</span>`:''}
+                        ${pb.doi?`<a href="${pb.doi}" target="_blank" class="text-xs text-blue-500 hover:underline truncate max-w-xs">${pb.doi}</a>`:''}
+                    </div>
+                </div>`).join('');
+        } else {
+            pubDiv.innerHTML='<p class="text-center text-gray-400 py-6">No publication data</p>';
+        }
         // Job
         document.getElementById('dJobTitle').textContent=a.job_title||'—';
         document.getElementById('dJobDept').textContent=a.job_dept||'—';
