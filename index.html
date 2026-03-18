@@ -142,20 +142,10 @@
               </ul>
             </div>
             <div class="flex items-center gap-3">
-              <div id="logoContainer1">
-                <img
-                  class="h-16 w-auto"
-                  src="/image/BAUETLogo.jpeg"
-                  alt="BAUET Logo"
-                />
-              </div>
-
-              <div class="playfair text-[#246b07] font-bold leading-tight">
-                <img src="/image/BAUETLogo.jpeg" alt="" />
+              <img class="h-14 w-auto" src="image/BAUET Logo.jpeg" alt="BAUET Logo" onerror="this.style.display='none'">
+              <div class="playfair text-[#246b07] font-bold leading-tight whitespace-nowrap">
                 <p class="text-base">Bangladesh Army University</p>
-                <p class="text-sm font-semibold text-gray-600">
-                  of Engineering & Technology
-                </p>
+                <p class="text-sm font-semibold text-gray-600">of Engineering & Technology</p>
               </div>
             </div>
           </div>
@@ -357,240 +347,28 @@
               onchange="filterJobs()"
             >
               <option value="">All Departments</option>
-              <option value="CSE">CSE</option>
-              <option value="EEE">EEE</option>
-              <option value="Civil">Civil</option>
+              <option value="CSE">CSE — Computer Science & Engineering</option>
+              <option value="EEE">EEE — Electrical & Electronic Eng.</option>
+              <option value="Civil">Civil Engineering</option>
+              <option value="ME">ME — Mechanical Engineering</option>
+              <option value="BBA">BBA — Business Administration</option>
+              <option value="ELL">ELL — English Language & Literature</option>
+              <option value="LLB">LLB — Law</option>
+              <option value="ICE">ICE — Information & Comm. Engineering</option>
+              <option value="Math">Mathematics</option>
+              <option value="Physics">Physics</option>
+              <option value="Chemistry">Chemistry</option>
+              <option value="Sociology">Sociology</option>
               <option value="Administration">Administration</option>
             </select>
           </div>
         </div>
 
         <!-- Job Cards Grid -->
-        <div
-          id="jobGrid"
-          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
-        >
-          <!-- Job Card 1 -->
-          <div
-            class="job-card bg-white rounded-xl shadow-sm p-6"
-            data-dept="CSE"
-            data-title="Lecturer Computer Science"
-          >
-            <div class="flex justify-between items-start mb-3">
-              <span
-                class="badge bg-green-100 text-[#246b07] border-none font-semibold text-xs px-3 py-2"
-                >CSE Department</span
-              >
-              <span class="badge badge-deadline text-xs px-2 py-1"
-                >⏰ 15 Mar 2026</span
-              >
-            </div>
-            <h3 class="font-bold text-gray-800 text-lg mb-1">
-              Lecturer, Computer Science & Engineering
-            </h3>
-            <p class="text-gray-500 text-sm mb-4 leading-relaxed">
-              Full-time faculty position. M.Sc. or equivalent in CSE required.
-              Fresh graduates with strong academic record encouraged to apply.
-            </p>
-            <div class="flex flex-wrap gap-2 mb-4 text-xs text-gray-500">
-              <span class="flex items-center gap-1">📋 Full-Time</span>
-              <span class="flex items-center gap-1">💰 As per BAUET Scale</span>
-              <span class="flex items-center gap-1">🎓 M.Sc. Required</span>
-            </div>
-            <div class="flex justify-between items-center">
-              <span class="text-xs text-gray-400">Fee: ৳500</span>
-              <a
-                href="login.html"
-                class="btn bg-[#246b07] text-white btn-sm px-5 hover:bg-green-800"
-                >Apply Now</a
-              >
-            </div>
-          </div>
-
-          <!-- Job Card 2 -->
-          <div
-            class="job-card bg-white rounded-xl shadow-sm p-6"
-            data-dept="EEE"
-            data-title="Assistant Professor EEE"
-          >
-            <div class="flex justify-between items-start mb-3">
-              <span
-                class="badge bg-blue-100 text-blue-700 border-none font-semibold text-xs px-3 py-2"
-                >EEE Department</span
-              >
-              <span class="badge badge-deadline text-xs px-2 py-1"
-                >⏰ 20 Mar 2026</span
-              >
-            </div>
-            <h3 class="font-bold text-gray-800 text-lg mb-1">
-              Assistant Professor, Electrical & Electronic Engineering
-            </h3>
-            <p class="text-gray-500 text-sm mb-4 leading-relaxed">
-              Seeking experienced faculty for EEE department. Ph.D. preferred or
-              equivalent research experience.
-            </p>
-            <div class="flex flex-wrap gap-2 mb-4 text-xs text-gray-500">
-              <span class="flex items-center gap-1">📋 Full-Time</span>
-              <span class="flex items-center gap-1">💰 Grade 6</span>
-              <span class="flex items-center gap-1">🎓 Ph.D. Preferred</span>
-            </div>
-            <div class="flex justify-between items-center">
-              <span class="text-xs text-gray-400">Fee: ৳700</span>
-              <a
-                href="login.html"
-                class="btn bg-[#246b07] text-white btn-sm px-5 hover:bg-green-800"
-                >Apply Now</a
-              >
-            </div>
-          </div>
-
-          <!-- Job Card 3 -->
-          <div
-            class="job-card bg-white rounded-xl shadow-sm p-6"
-            data-dept="Civil"
-            data-title="Lab Assistant Civil"
-          >
-            <div class="flex justify-between items-start mb-3">
-              <span
-                class="badge bg-orange-100 text-orange-700 border-none font-semibold text-xs px-3 py-2"
-                >Civil Engineering</span
-              >
-              <span class="badge badge-deadline text-xs px-2 py-1"
-                >⏰ 25 Mar 2026</span
-              >
-            </div>
-            <h3 class="font-bold text-gray-800 text-lg mb-1">
-              Lab Assistant, Civil Engineering
-            </h3>
-            <p class="text-gray-500 text-sm mb-4 leading-relaxed">
-              Support laboratory operations. Diploma in Civil Engineering
-              required. Experience preferred.
-            </p>
-            <div class="flex flex-wrap gap-2 mb-4 text-xs text-gray-500">
-              <span class="flex items-center gap-1">📋 Full-Time</span>
-              <span class="flex items-center gap-1">💰 Grade 12</span>
-              <span class="flex items-center gap-1">🎓 Diploma</span>
-            </div>
-            <div class="flex justify-between items-center">
-              <span class="text-xs text-gray-400">Fee: ৳300</span>
-              <a
-                href="login.html"
-                class="btn bg-[#246b07] text-white btn-sm px-5 hover:bg-green-800"
-                >Apply Now</a
-              >
-            </div>
-          </div>
-
-          <!-- Job Card 4 -->
-          <div
-            class="job-card bg-white rounded-xl shadow-sm p-6"
-            data-dept="Administration"
-            data-title="Office Assistant Administration"
-          >
-            <div class="flex justify-between items-start mb-3">
-              <span
-                class="badge bg-purple-100 text-purple-700 border-none font-semibold text-xs px-3 py-2"
-                >Administration</span
-              >
-              <span class="badge badge-deadline text-xs px-2 py-1"
-                >⏰ 10 Apr 2026</span
-              >
-            </div>
-            <h3 class="font-bold text-gray-800 text-lg mb-1">
-              Office Assistant, Administration
-            </h3>
-            <p class="text-gray-500 text-sm mb-4 leading-relaxed">
-              General administrative duties. HSC pass required with computer
-              literacy. Bangladeshi nationals only.
-            </p>
-            <div class="flex flex-wrap gap-2 mb-4 text-xs text-gray-500">
-              <span class="flex items-center gap-1">📋 Full-Time</span>
-              <span class="flex items-center gap-1">💰 Grade 14</span>
-              <span class="flex items-center gap-1">🎓 HSC</span>
-            </div>
-            <div class="flex justify-between items-center">
-              <span class="text-xs text-gray-400">Fee: ৳200</span>
-              <a
-                href="login.html"
-                class="btn bg-[#246b07] text-white btn-sm px-5 hover:bg-green-800"
-                >Apply Now</a
-              >
-            </div>
-          </div>
-
-          <!-- Job Card 5 -->
-          <div
-            class="job-card bg-white rounded-xl shadow-sm p-6"
-            data-dept="CSE"
-            data-title="Senior Lecturer CSE"
-          >
-            <div class="flex justify-between items-start mb-3">
-              <span
-                class="badge bg-green-100 text-[#246b07] border-none font-semibold text-xs px-3 py-2"
-                >CSE Department</span
-              >
-              <span
-                class="badge bg-red-100 text-red-600 border-none text-xs px-2 py-1"
-                >🔥 Urgent</span
-              >
-            </div>
-            <h3 class="font-bold text-gray-800 text-lg mb-1">
-              Senior Lecturer, Computer Science & Engineering
-            </h3>
-            <p class="text-gray-500 text-sm mb-4 leading-relaxed">
-              Minimum 2 years teaching experience required. Specialization in
-              AI/ML or Networks preferred.
-            </p>
-            <div class="flex flex-wrap gap-2 mb-4 text-xs text-gray-500">
-              <span class="flex items-center gap-1">📋 Full-Time</span>
-              <span class="flex items-center gap-1">💰 Grade 7</span>
-              <span class="flex items-center gap-1">🎓 M.Sc.</span>
-            </div>
-            <div class="flex justify-between items-center">
-              <span class="text-xs text-gray-400">Fee: ৳600</span>
-              <a
-                href="login.html"
-                class="btn bg-[#246b07] text-white btn-sm px-5 hover:bg-green-800"
-                >Apply Now</a
-              >
-            </div>
-          </div>
-
-          <!-- Job Card 6 -->
-          <div
-            class="job-card bg-white rounded-xl shadow-sm p-6"
-            data-dept="Administration"
-            data-title="Accountant Administration"
-          >
-            <div class="flex justify-between items-start mb-3">
-              <span
-                class="badge bg-purple-100 text-purple-700 border-none font-semibold text-xs px-3 py-2"
-                >Administration</span
-              >
-              <span class="badge badge-deadline text-xs px-2 py-1"
-                >⏰ 5 Apr 2026</span
-              >
-            </div>
-            <h3 class="font-bold text-gray-800 text-lg mb-1">
-              Accountant, Finance & Accounts
-            </h3>
-            <p class="text-gray-500 text-sm mb-4 leading-relaxed">
-              B.Com/M.Com with minimum 3 years experience in public university
-              accounting preferred.
-            </p>
-            <div class="flex flex-wrap gap-2 mb-4 text-xs text-gray-500">
-              <span class="flex items-center gap-1">📋 Full-Time</span>
-              <span class="flex items-center gap-1">💰 Grade 9</span>
-              <span class="flex items-center gap-1">🎓 B.Com</span>
-            </div>
-            <div class="flex justify-between items-center">
-              <span class="text-xs text-gray-400">Fee: ৳400</span>
-              <a
-                href="login.html"
-                class="btn bg-[#246b07] text-white btn-sm px-5 hover:bg-green-800"
-                >Apply Now</a
-              >
-            </div>
+        <div id="jobGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="col-span-3 text-center py-16 text-gray-400" id="jobLoadingMsg">
+            <span class="loading loading-spinner loading-lg text-[#246b07]"></span>
+            <p class="mt-3 text-sm">Loading job circulars...</p>
           </div>
         </div>
 
@@ -742,7 +520,7 @@
               </li>
               <li class="flex items-center gap-2">
                 <span>📧</span>
-                <span>recruitment@bauet.ac.bd</span>
+                <span><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="2f5d4a4c5d5a465b424a415b6f4d4e5a4a5b014e4c014d4b">[email&#160;protected]</a></span>
               </li>
               <li class="flex items-center gap-2">
                 <span>🌐</span>
@@ -767,7 +545,7 @@
       </div>
     </footer>
 
-    <script>
+    <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
       // Handle missing images
       document.querySelectorAll("img").forEach((img) => {
         img.addEventListener("error", function () {
@@ -775,33 +553,87 @@
         });
       });
 
-      function filterJobs() {
-        const search = document
-          .getElementById("searchInput")
-          .value.toLowerCase();
-        const dept = document.getElementById("deptFilter").value;
-        const cards = document.querySelectorAll("#jobGrid .job-card");
-        let visibleCount = 0;
+      // ===== Load jobs from API =====
+      let allIndexJobs = [];
 
-        cards.forEach((card) => {
-          const title = card.dataset.title.toLowerCase();
-          const cardDept = card.dataset.dept;
+      async function loadIndexJobs() {
+        try {
+          // Use path relative to current page location
+          const base = window.location.pathname.replace(/\/[^/]*$/, '/');
+          const r = await fetch(base + 'api/get_jobs.php');
+          const d = await r.json();
+          allIndexJobs = d.jobs || [];
+          renderIndexJobs();
+        } catch(e) {
+          document.getElementById('jobGrid').innerHTML =
+            '<div class="col-span-3 text-center py-10 text-gray-400 text-sm">Could not load jobs. Please refresh the page.</div>';
+        }
+      }
 
-          const matchSearch = !search || title.includes(search);
-          const matchDept = !dept || cardDept === dept;
+      function renderIndexJobs() {
+        var search = (document.getElementById('searchInput') ? document.getElementById('searchInput').value : '').toLowerCase();
+        var dept = document.getElementById('deptFilter') ? document.getElementById('deptFilter').value : '';
+        var el = document.getElementById('jobGrid');
+        var noRes = document.getElementById('noResults');
 
-          if (matchSearch && matchDept) {
-            card.style.display = "block";
-            visibleCount++;
-          } else {
-            card.style.display = "none";
-          }
+        var filtered = allIndexJobs.filter(function(j) {
+          var matchSearch = !search || j.title.toLowerCase().indexOf(search) >= 0;
+          var matchDept = !dept || j.department === dept;
+          return matchSearch && matchDept;
         });
 
-        document
-          .getElementById("noResults")
-          .classList.toggle("hidden", visibleCount > 0);
+        if (!filtered.length) {
+          el.innerHTML = '';
+          if(noRes) noRes.classList.remove('hidden');
+          return;
+        }
+        if(noRes) noRes.classList.add('hidden');
+
+        var deptColors = {
+          'CSE':'bg-blue-100 text-blue-700',
+          'EEE':'bg-yellow-100 text-yellow-700',
+          'Civil':'bg-orange-100 text-orange-700',
+          'ME':'bg-purple-100 text-purple-700',
+          'BBA':'bg-pink-100 text-pink-700',
+          'ELL':'bg-teal-100 text-teal-700',
+          'LLB':'bg-red-100 text-red-700',
+          'ICE':'bg-cyan-100 text-cyan-700',
+          'Math':'bg-indigo-100 text-indigo-700',
+          'Physics':'bg-violet-100 text-violet-700',
+          'Chemistry':'bg-lime-100 text-lime-700',
+          'Sociology':'bg-rose-100 text-rose-700',
+          'Administration':'bg-green-100 text-green-700'
+        };
+
+        el.innerHTML = filtered.map(function(j) {
+          var dc = deptColors[j.department] || 'bg-green-100 text-green-700';
+          var isUrgent = j.is_urgent;
+          var deadline = j.deadline_formatted || j.deadline || '';
+          var desc = (j.description || '').substring(0, 120);
+          var fee = j.fee_formatted || ('\u09F3' + (j.application_fee || 0));
+          var urgentBadge = isUrgent
+            ? '<span class="badge badge-error badge-sm ml-2">&#128293; Urgent</span>'
+            : '';
+          return '<div class="job-card bg-white rounded-xl shadow-sm p-6 border border-gray-100 hover:shadow-md transition-all" data-dept="' + j.department + '" data-title="' + j.title.toLowerCase() + '">'
+            + '<div class="flex justify-between items-start mb-3">'
+            + '<span class="badge ' + dc + ' border-none text-xs font-semibold px-3 py-1">' + j.department + ' Dept</span>'
+            + '<span class="text-xs text-gray-400">&#9200; ' + deadline + '</span>'
+            + '</div>'
+            + '<h3 class="font-bold text-gray-800 text-base mb-2 leading-snug">' + j.title + urgentBadge + '</h3>'
+            + '<p class="text-gray-500 text-sm mb-4 leading-relaxed">' + desc + (desc.length >= 120 ? '...' : '') + '</p>'
+            + '<div class="flex justify-between items-center pt-3 border-t border-gray-100">'
+            + '<span class="text-sm font-semibold text-gray-600">Fee: ' + fee + '</span>'
+            + '<a href="login.html" class="btn bg-[#246b07] text-white btn-sm px-5 hover:bg-green-800">Apply Now</a>'
+            + '</div>'
+            + '</div>';
+        }).join('');
       }
+
+      function filterJobs() { renderIndexJobs(); }
+
+      document.addEventListener('DOMContentLoaded', function() {
+        loadIndexJobs();
+      });
     </script>
   </body>
 </html>
